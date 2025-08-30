@@ -1,0 +1,64 @@
+*{
+    margin:0%;
+    padding:0%;
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 100%;
+    width: 100%; 
+    background-color: rgb(172, 172, 198)
+}
+
+
+.card{
+    height: 350px;
+    width: 250px;
+    border: 2px solid black;
+    position: absolute; 
+    bottom: 150px;
+    left: 50%;
+    border-radius: 20px;
+}
+
+#card1{
+    z-index: 5;
+    background-image: url(pikachu_photo.jpg);
+    background-size: cover;
+}
+#card2{
+    z-index: 4;
+    rotate: -4deg;
+    background-image: url(bulbasaur_photo.png);
+    background-size: cover;
+}
+#card3{
+    rotate: -8deg;
+    z-index: 3;
+    background-image: url(charizard_photo.jpg);
+    background-size: cover;
+}
+#card4{
+    rotate: -12deg;
+    z-index: 2;
+    background-image: url(pokemon1_photo.jpg);
+    background-size: cover;
+}
+#card5{
+    rotate:-16deg;
+    z-index: 1;
+    background-image: url(pokemon2_photo.jpg);
+    background-size: cover;
+}
+#card2:hover{
+    z-index: 10;
+}
+#card3:hover{
+    z-index: 10;
+}
+#card4:hover{
+    z-index: 10;
+}
+#card5:hover{
+    z-index: 10;
+}
